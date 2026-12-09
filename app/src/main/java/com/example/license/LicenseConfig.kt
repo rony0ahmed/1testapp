@@ -5,8 +5,8 @@ package com.example.license
  * Deploy LicenseServer.gs then paste the Web App URL here.
  */
 object LicenseConfig {
-  // Example: "https://script.google.com/macros/s/AKfycbxxxxx/exec"
-  const val LICENSE_SERVER_URL = "https://script.google.com/macros/s/AKfycbzPpVnBezJe4-sV09DdM6t5V9xSO6NGShSQ_kvriiYdFvw39BUu0d5Id2Ix99teiDbRrQ/exec"
+  // Example: "https://script.google.com/macros/s/AKfycbyD5_5p-bX7HkIg_W0ECFXCk7TG_5NfN1MwibLhTHL4lAjfXQyxsinGsr1hepZyYc_WCQ/exec"
+  const val LICENSE_SERVER_URL = "https://script.google.com/macros/s/AKfycbyD5_5p-bX7HkIg_W0ECFXCk7TG_5NfN1MwibLhTHL4lAjfXQyxsinGsr1hepZyYc_WCQ/exec"
 
   // Must match SECRET_TOKEN inside scripts/LicenseServer.gs
   const val SECRET_TOKEN = "CHANGE_THIS_TO_A_LONG_RANDOM_STRING"
